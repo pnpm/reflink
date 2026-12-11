@@ -14,7 +14,8 @@
   ],
   "main": "reflink.linux-arm64-gnu.node",
   "files": [
-    "reflink.linux-arm64-gnu.node"
+    "reflink.linux-arm64-gnu.node",
+    "LICENSE"
   ],
   "license": "MIT",
   "engines": {

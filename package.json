@@ -20,6 +20,7 @@
     "npmClient": "npm"
   },
   "files": [
+    "LICENSE",
     "binding.js",
     "binding.d.ts",
     "index.js",
