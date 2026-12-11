@@ -14,7 +14,8 @@
   ],
   "main": "reflink.darwin-arm64.node",
   "files": [
-    "reflink.darwin-arm64.node"
+    "reflink.darwin-arm64.node",
+    "LICENSE"
   ],
   "license": "MIT",
   "engines": {

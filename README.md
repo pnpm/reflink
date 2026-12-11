@@ -51,3 +51,7 @@ pnpm install
 pnpm build
 pnpm test
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE) for details.
