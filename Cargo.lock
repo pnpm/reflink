@@ -76,9 +76,9 @@ dependencies = [
 
 [[package]]
 name = "copy_on_write"
-version = "0.2.2"
+version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a1952f6f7ea66b92f003650ee090cc188016172c118476a168f3b5d82057f178"
+checksum = "3df67fdaf1a9784d0f9024fed4b19fbdba80ee7d4c31b4b0ea2b914181267856"
 dependencies = [
  "env_logger",
  "futures",
