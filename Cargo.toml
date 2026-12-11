@@ -9,7 +9,7 @@ repository = "https://github.com/pnpm/reflink"
 crate-type = ["cdylib"]
 
 [dependencies]
-copy_on_write = "0.2.1"
+copy_on_write = "0.2.2"
 futures = "0.3.31"
 # Default enable napi4 feature, see https://nodejs.org/api/n-api.html#node-api-version-matrix
 napi = { version = "2.16.13", default-features = false, features = ["napi4"] }
